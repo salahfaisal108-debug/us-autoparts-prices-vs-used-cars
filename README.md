@@ -59,18 +59,26 @@ Everything is in `build.py`, about 200 lines of plain Python with pandas and mat
 Parts inflation ran at roughly two and a half times the general rate. That is not a story
 about inflation in general; it is specific to the parts line.
 
+![Total price change since 2019](chart_4_total_change.png)
+
 **2. The ratio moved 32% in seven years.** Measured in used cars, a basket of parts cost 100
 in 2019 and 132 in November 2026. It did not move in a straight line: it fell to 77 in
 mid-2022, when used-car prices spiked 47% in two years and parts looked cheap by comparison,
 then climbed 71% from that trough as used-car prices fell back and parts kept going.
 
+![Parts index divided by the used-car index](chart_3_parts_vs_car.png)
+
 **3. The paths separated in 2023 and never rejoined.** In 2022 used cars and parts both rose
 about 13%. From 2023 the used-car index turned negative (-7.1%, -5.9%, then -2.6% in 2026)
 while parts rose 17.1%, 7.4%, 8.6% and 5.0%. Four straight years in opposite directions.
 
+![Year-on-year change, annual averages](chart_2_annual_change.png)
+
 **4. Labour did not lead the way.** Repair prices rose 12.5% in 2022, then cooled to 1.5% in
 2024, and came back to 6.5% in 2026. Over the whole period labour rose 49% against 78% for
 parts, so the parts share of a repair bill is structurally higher than it was in 2019.
+
+![The four indices since 2019](chart_1_index.png)
 
 **What this means if you price parts or run a workshop.** The pressure in the job card is
 coming from the material, not the labour. Any pricing model that applies a single inflation
